@@ -1,0 +1,21 @@
+# Tested with Python 3.10+
+
+# --- Core Spark ---
+pyspark==3.5.1
+
+# --- Data download ---
+kagglehub>=0.3.0
+
+# --- Notebooks & viz (used inside notebooks for plots over small aggregates) ---
+jupyterlab>=4.0
+ipykernel>=6.0
+matplotlib>=3.7
+seaborn>=0.12
+pandas>=2.0
+
+# --- GraphFrames (notebook 04) ---
+# The JVM jar is pulled from Maven at SparkSession build time via get_spark(
+#   packages=["graphframes:graphframes:0.8.3-spark3.5-s_2.12"]) which matches the
+# pinned pyspark 3.5.x above. The line below is only the thin Python wrapper that
+# exposes `from graphframes import GraphFrame`.
+graphframes>=0.6
